@@ -1,0 +1,32 @@
+# Kognix robots.txt — explicit allowlist for Search & AI GEO crawlers
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: YandexAdditional
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://kognix-app.ru/sitemap.xml

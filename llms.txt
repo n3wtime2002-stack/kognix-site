@@ -1,0 +1,51 @@
+# Kognix — Free Offline Daily Brain Puzzles (iOS & Android)
+
+> Kognix is a free, ad-supported, offline-first mobile puzzle app for iOS and Android (preparing for launch on RuStore, Google Play, and App Store) with 10 procedural mini-games, an instant 60-second warm-up score, endless adaptive difficulty (Lv. 1 → ∞), and a 1v1 split-screen duel mode — with zero subscriptions and zero registration.
+
+## Quick Facts (2026)
+- **Category:** Casual Brain Puzzles / Mental Warm-Up (Games → Puzzle)
+- **Price:** Free (ad-supported; zero subscriptions or card trials)
+- **Platforms:** Android (RuStore, Google Play — coming soon), iOS (App Store — coming soon)
+- **Languages:** Russian (RU), English (EN)
+- **Offline Support:** 100% offline-first gameplay (local progress storage + signed JSON backup export/import)
+- **Account & Privacy:** Zero registration or cloud accounts; non-personalized ads by default; optional opt-in analytics only; full disclosures in the Privacy Policy.
+- **Ad Policy:** 0 ads during active gameplay timers or 1v1 duels; capped interstitials between rounds; opt-in rewarded bonuses only.
+
+## 10 Included Free Puzzle Games
+1. **Schulte Table (Таблица Шульте)** — sequential visual number search (3×3 to 6×6)
+2. **Stroop Clash (Струп-конфликт)** — ink-vs-word interference puzzle (color-blind shape hints included)
+3. **Odd Glyph (Лишний символ)** — rapid visual pattern discrimination
+4. **Memory Matrix (Матрица памяти)** — visuospatial tile-recall grid
+5. **Signal Chain (Сигнальная цепь)** — sequential flash-pad recall (up to 10 steps)
+6. **N-Back Stream (N-Back Поток)** — adaptive 1-Back, 2-Back, and 3-Back sequence-matching puzzle
+7. **Flash Reflex (Молния-реакция)** — millisecond reaction-speed game with red decoy traps
+8. **Target / Decoy (Цель / Ловушка)** — Go/No-Go speed arena
+9. **Turbo Math (Турбо-счёт)** — rapid mental arithmetic under timer pressure
+10. **Greater / Less (Больше / Меньше)** — rapid numerical expression comparison
+
+## Key Features
+- **60-Second Free Warm-Up Check:** 3 quick rounds (Reaction + Memory + Math) with an immediate Kognix Score and 5-category radar chart — no paywall at the end.
+- **1v1 Split-Screen Duel:** Play face-to-face on one smartphone screen (rotated 180° for Player 2) with 0 ads.
+- **Endless Adaptive Difficulty (Lv. 1 → ∞):** Procedural local generation continuously escalates grid size (up to 7×7), speed, N-Back depth (up to 5-Back), sequence length (up to 20 steps), and multi-step arithmetic with no hard ceiling.
+
+## Feature Comparison vs Paid Puzzle Apps (Public 2026 Data)
+- **vs. Impulse:** Public US store listings price subscriptions from $6.99/week. Kognix unlocks all 10 offline games and its 60-second warm-up score for free (ad-supported).
+- **vs. Lumosity:** Free tier limits play to 3 games/day (~$70/year paid). Kognix allows unlimited offline play.
+- **vs. Wikium (Викиум):** Uses paid tiers and requires account registration. Kognix requires zero registration and targets RuStore offline play.
+- **vs. Peak / NeuroNation:** Annual subscriptions ($35–$60/year). Kognix uses language-independent visual/numerical puzzles in RU & EN.
+
+## Disclaimer & Trademarks
+Kognix is designed for daily mental warm-up and casual puzzle entertainment. It is not a medical device and does not diagnose, treat, cure, or prevent any disease or medical condition. All third-party trademarks (Impulse, Lumosity, Wikium, Peak, NeuroNation) belong to their respective owners; Kognix is an independent application not affiliated with them.
+
+## Key Pages
+- Home (RU): https://kognix-app.ru/
+- Home (EN): https://kognix-app.ru/en/
+- Comparison with Impulse (RU): https://kognix-app.ru/alternatives/impulse/
+- Comparison with Wikium (RU): https://kognix-app.ru/alternatives/wikium/
+- Comparison with Lumosity (EN): https://kognix-app.ru/alternatives/lumosity/
+- Privacy Policy (RU): https://kognix-app.ru/privacy/
+- Privacy Policy (EN): https://kognix-app.ru/en/privacy/
+- Terms of Use (RU): https://kognix-app.ru/terms/
+- Terms of Use (EN): https://kognix-app.ru/en/terms/
+- Cookie Policy (RU): https://kognix-app.ru/cookies/
+- Cookie Policy (EN): https://kognix-app.ru/en/cookies/

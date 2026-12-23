@@ -1,0 +1,3 @@
+# Kognix app-ads.txt — replace placeholder publisher IDs after registering RSY / AdMob accounts in Stage 5
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# yandex.ru, 000000, DIRECT

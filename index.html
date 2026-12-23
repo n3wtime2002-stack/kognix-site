@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kognix — бесплатные головоломки для разминки ума без подписки (iOS и Android)</title>
+  <meta name="description" content="Kognix — бесплатное оффлайн-приложение с 10 процедурными мини-играми на внимание, память, реакцию и устный счёт, бесконечным ростом сложности (Ур. 1 → ∞) и дуэлью 1 на 1 на одном телефоне.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./assets/icon-512.png">
+  <link rel="canonical" href="https://kognix-app.ru/">
+  <link rel="alternate" hreflang="ru" href="https://kognix-app.ru/">
+  <link rel="alternate" hreflang="en" href="https://kognix-app.ru/en/">
+  <link rel="alternate" hreflang="x-default" href="https://kognix-app.ru/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kognix — 10 бесплатных игр для ума оффлайн (Ур. 1 → ∞)">
+  <meta property="og:description" content="10 процедурных мини-игр без подписки и регистрации, 60-секундная разминка с мгновенным индексом и дуэль 1 на 1 на одном экране.">
+  <meta property="og:url" content="https://kognix-app.ru/">
+  <meta property="og:image" content="https://kognix-app.ru/og-kognix.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Kognix",
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "Puzzle",
+    "operatingSystem": "iOS, Android",
+    "inLanguage": ["ru", "en"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+    "description": "Бесплатное оффлайн-приложение с 10 процедурными мини-играми на внимание, память, скорость реакции и устный счёт, бесконечным ростом сложности (Ур. 1 → ∞), 60-секундной разминкой и локальной дуэлью 1 на 1."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Почему Kognix бесплатный, если аналоги продаются по подписке?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Все 10 мини-игр и бесконечная адаптивная сложность работают локально на вашем смартфоне без дорогих облачных серверов. Проект поддерживается ненавязчивой рекламой в меню и паузах между раундами."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Есть ли конец у игр или уровни растут бесконечно?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Конца нет: все 10 мини-игр генерируются процедурно, а сложность растёт бесконечно (Ур. 1 → ∞) — сетка Шульте и Лишнего символа доходит до 7×7, N-Back до 5-Back, Сигнальная цепь до 20 шагов, а задачи устного счёта масштабируются без потолка."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Заменяет ли Kognix врача или медицинское обследование?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. Kognix — это развлекательное приложение для ежедневной умственной разминки. Оно не является медицинским изделием и не предназначено для диагностики или лечения заболеваний."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Как перенести прогресс на новый телефон без регистрации?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "В разделе «Прогресс → Настройки» нажмите «Экспорт прогресса (.json)» и сохраните подписанный файл резервной копии — восстановить его на другом устройстве можно за несколько секунд."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="./">
+        <img class="brand-icon" src="./assets/icon-128.png" alt="Иконка Kognix" width="36" height="36">
+        <span>KOGNIX</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#games">10 игр</a>
+        <a href="#duel">Дуэль 1v1</a>
+        <a href="#compare">Сравнение</a>
+        <a href="#legal">Документы</a>
+        <a href="./alternatives/impulse/">vs Impulse</a>
+        <a href="./alternatives/wikium/">vs Викиум</a>
+        <span class="lang-switch" aria-label="Выбор языка">
+          <span class="active">RU</span>
+          <a href="./en/">EN</a>
+        </span>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <span class="hero-badge"><span class="hero-dot"></span>0 ₽ ПОДПИСОК · 100% ОФФЛАЙН · УР. 1 → ∞</span>
+          <h1>Ежедневная разминка ума <span class="accent">без платных стен</span></h1>
+          <p class="hero-lead">
+            <strong>Kognix</strong> — бесплатное мобильное приложение для iOS и Android с 10 процедурными мини-играми на внимание, память, реакцию, счёт и логику. Бесконечный рост сложности, мгновенный результат 60-секундной разминки и дуэль 1 на 1 на одном экране — без регистрации и без привязки карты.
+          </p>
+          <div class="cta-row">
+            <a class="k-btn" href="./app/">Открыть на iPhone / Web</a>
+            <a class="k-btn k-btn-coral" href="https://github.com/n3wtime2002-stack/kognix/releases/latest/download/kognix-android.apk">Скачать Android APK</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-val">10 игр</div>
+              <div class="metric-label">открыты сразу и без лимита</div>
+            </div>
+            <div>
+              <div class="metric-val">Ур. 1 → ∞</div>
+              <div class="metric-label">бесконечный рост сложности</div>
+            </div>
+            <div>
+              <div class="metric-val">0 форм</div>
+              <div class="metric-label">без аккаунтов и сбора ПДн</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-stack">
+          <div class="hero-banner-frame">
+            <img src="./assets/feature-hero.jpg" alt="Фирменный визуал Kognix — 3D логотип Origami K и тактильные пазл-плитки" width="1280" height="720">
+          </div>
+          <div class="hero-pills">
+            <span class="hero-pill">RuStore · Google Play · App Store</span>
+            <span class="hero-pill">0 рекламы во время игры</span>
+            <span class="hero-pill">Подписанный JSON-бэкап</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 Games Grid -->
+      <section id="games" class="section">
+        <div class="section-eyebrow">Каталог тренажёров</div>
+        <h2>Все 10 бесплатных мини-игр — без дневных лимитов</h2>
+        <p class="section-lead">
+          Каждая игра генерируется локально на устройстве: никаких повторяющихся уровней и никакого «потолка» на 20-м уровне — с ростом точности открываются сетки 7×7, 5-Back, 20-шаговые цепочки и многошаговый счёт.
+        </p>
+        <div class="games-grid">
+          <article class="card">
+            <span class="game-num">01</span>
+            <span class="tag tag-focus">Внимание</span>
+            <h3>Таблица Шульте</h3>
+            <p>Поиск чисел от 1 до N на скорость — сетка растёт от 3×3 до хардкорных 7×7 (49 ячеек).</p>
+          </article>
+          <article class="card">
+            <span class="game-num">02</span>
+            <span class="tag tag-focus">Внимание</span>
+            <h3>Струп-конфликт</h3>
+            <p>Цвет чернил против смысла слова + хаотичная смена правил на Ур. 30+ и подсказки форм.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">03</span>
+            <span class="tag tag-focus">Внимание</span>
+            <h3>Лишний символ</h3>
+            <p>Поиск одной ячейки, нарушающей паттерн — до сетки 7×7 со скрытыми поворотами на 90°.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">04</span>
+            <span class="tag tag-memory">Память</span>
+            <h3>Матрица памяти</h3>
+            <p>Запоминание вспыхивающих плиток — до поля 6×6 (18 целей) со вспышкой 650 мс.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">05</span>
+            <span class="tag tag-memory">Память</span>
+            <h3>Сигнальная цепь</h3>
+            <p>Повторение порядка вспышек на тактильном поле 3×3 длиной до 20 шагов подряд.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">06</span>
+            <span class="tag tag-memory">Память</span>
+            <h3>N-Back Поток</h3>
+            <p>Адаптивный поток совпадений на N шагов назад: от 1-Back до 4-Back и 5-Back.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">07</span>
+            <span class="tag tag-reaction">Реакция</span>
+            <h3>Молния-реакция</h3>
+            <p>Замер отклика в миллисекундах с красными обманками и непредсказуемым ритмом.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">08</span>
+            <span class="tag tag-reaction">Реакция</span>
+            <h3>Цель / Ловушка</h3>
+            <p>Аркада Go/No-Go: жми зелёные цели, пропускай красные ловушки (окно до 420 мс).</p>
+          </article>
+          <article class="card">
+            <span class="game-num">09</span>
+            <span class="tag tag-math">Счёт</span>
+            <h3>Турбо-счёт</h3>
+            <p>Быстрый устный счёт с каверзными близкими вариантами и бесконечным ростом чисел.</p>
+          </article>
+          <article class="card">
+            <span class="game-num">10</span>
+            <span class="tag tag-logic">Логика</span>
+            <h3>Больше / Меньше</h3>
+            <p>Сравнение двух математических выражений на время с минимальной разницей значений.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Live Interface Showcase -->
+      <section class="section">
+        <div class="section-eyebrow">Живой интерфейс</div>
+        <h2>Тактильный дизайн без шума и прозрачная приватность</h2>
+        <p class="section-lead">
+          Реальные экраны приложения Kognix: быстрый вход в зарядку дня с переключателем RU/EN, 3-2-1 таймер перед стартом игры и честные настройки приватности по умолчанию.
+        </p>
+        <div class="showcase-grid">
+          <div class="showcase-card">
+            <div>
+              <h3>Зарядка дня и 5-минутный ритм</h3>
+              <p>3 подобранные игры на каждый день, серия дней, мгновенный переключатель языка RU/EN и бережный баннер с безопасным отступом.</p>
+            </div>
+            <div class="phone-shot">
+              <img src="./assets/screen-today.jpg" alt="Скриншот главного экрана Kognix — Зарядка дня, Индекс Kognix и переключатель RU/EN" loading="lazy" width="900" height="750">
+            </div>
+          </div>
+          <div class="showcase-card">
+            <div>
+              <h3>Приватность по умолчанию (152-ФЗ и GDPR)</h3>
+              <p>Персонализация рекламы и анонимная статистика выключены изначально. Подписанный HMAC-бэкап в JSON и удаление данных в 1 клик.</p>
+            </div>
+            <div class="phone-shot">
+              <img src="./assets/screen-privacy.jpg" alt="Скриншот экрана настроек Kognix — Приватность и реклама, экспорт JSON и дисклеймер" loading="lazy" width="900" height="750">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1v1 Split-Screen Duel -->
+      <section id="duel" class="section">
+        <div class="duel-banner">
+          <div>
+            <span class="duel-badge">1 VS 1 · НА ОДНОМ ТЕЛЕФОНЕ</span>
+            <h2>Дуэль на одном экране — 0 рекламы во время матча</h2>
+            <p>
+              Положите телефон на стол и соревнуйтесь вдвоём лицом к лицу: верхняя половина экрана автоматически перевёрнута на 180°. Идеально в дороге, на перерыве или на спор.
+            </p>
+          </div>
+          <div class="duel-box">
+            <ul>
+              <li>3 дисциплины: <strong>Молния-реакция</strong>, <strong>Турбо-счёт</strong>, <strong>Больше / Меньше</strong></li>
+              <li>Матчи до 5 или 10 побед с защитой от фальстартов</li>
+              <li>Работает на 100% оффлайн без интернета</li>
+              <li>Реванш в 1 нажатие по центру экрана</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison Table -->
+      <section id="compare" class="section">
+        <div class="section-eyebrow">Факты 2026 года</div>
+        <h2>Сравнение моделей доступа и функций</h2>
+        <p class="section-lead">
+          Открытое сравнение по публичным данным сторов: почему Kognix остаётся бесплатным и работает полностью оффлайн.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Приложение</th>
+                <th>Модель оплаты</th>
+                <th>Бесплатный доступ</th>
+                <th>Оффлайн и без регистрации</th>
+                <th>Дуэль 1 на 1 на одном экране</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>Kognix</strong></td>
+                <td><strong>Бесплатно (поддерживается рекламой)</strong></td>
+                <td>Все 10 игр + 60-сек разминка + Ур. 1 → ∞</td>
+                <td>Да, локальное хранение + JSON-экспорт</td>
+                <td>Да (0 рекламы во время матча)</td>
+              </tr>
+              <tr>
+                <td><a href="./alternatives/impulse/">Impulse</a></td>
+                <td>Подписка (в США от $6.99/нед)</td>
+                <td>Ограниченный доступ / платная подписка</td>
+                <td>Зависит от подписки</td>
+                <td>Нет</td>
+              </tr>
+              <tr>
+                <td><a href="./alternatives/lumosity/">Lumosity</a></td>
+                <td>Подписка (~$12/мес или ~$70/год)</td>
+                <td>Базовый лимит 3 игры в день</td>
+                <td>Требует аккаунт</td>
+                <td>Нет</td>
+              </tr>
+              <tr>
+                <td><a href="./alternatives/wikium/">Викиум</a></td>
+                <td>Платные тарифы и подписки</td>
+                <td>Ограниченный набор тренажёров</td>
+                <td>Требует аккаунт</td>
+                <td>Онлайн-формат</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Stores Status -->
+      <section id="stores" class="section">
+        <div class="section-eyebrow">Релиз и доступность</div>
+        <h2>Где будет доступен Kognix</h2>
+        <div class="bento-3">
+          <div class="card">
+            <span class="tag tag-reaction">Скоро · Android РФ</span>
+            <h3>RuStore</h3>
+            <p>Полная поддержка российских Android-устройств, работа оффлайн, монетизация через бережную РСЯ (Yandex Mobile Ads).</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-focus">Скоро · Android Мир</span>
+            <h3>Google Play</h3>
+            <p>Глобальная сборка с поддержкой русского и английского языков, Google AdMob (неперсонализированная по умолчанию) и Android Adaptive Icon.</p>
+          </div>
+          <div class="card">
+            <span class="tag tag-memory">Скоро · iPhone &amp; iPad</span>
+            <h3>App Store (iOS)</h3>
+            <p>Нативная поддержка Apple Privacy Manifest, портретный режим, 120 Гц ProMotion и строгий контроль согласий ATT / GDPR.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ (Matches JSON-LD 100% verbatim!) -->
+      <section id="faq" class="section">
+        <div class="section-eyebrow">Частые вопросы</div>
+        <h2>Ответы на главные вопросы о Kognix</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Почему Kognix бесплатный, если аналоги продаются по подписке?</summary>
+            <p>Все 10 мини-игр и бесконечная адаптивная сложность работают локально на вашем смартфоне без дорогих облачных серверов. Проект поддерживается ненавязчивой рекламой в меню и паузах между раундами.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Есть ли конец у игр или уровни растут бесконечно?</summary>
+            <p>Конца нет: все 10 мини-игр генерируются процедурно, а сложность растёт бесконечно (Ур. 1 → ∞) — сетка Шульте и Лишнего символа доходит до 7×7, N-Back до 5-Back, Сигнальная цепь до 20 шагов, а задачи устного счёта масштабируются без потолка.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Заменяет ли Kognix врача или медицинское обследование?</summary>
+            <p>Нет. Kognix — это развлекательное приложение для ежедневной умственной разминки. Оно не является медицинским изделием и не предназначено для диагностики или лечения заболеваний.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как перенести прогресс на новый телефон без регистрации?</summary>
+            <p>В разделе «Прогресс → Настройки» нажмите «Экспорт прогресса (.json)» и сохраните подписанный файл резервной копии — восстановить его на другом устройстве можно за несколько секунд.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 6-Point Legal Compliance Center (matching RU web law checklist!) -->
+      <section id="legal" class="section">
+        <div class="section-eyebrow">Юридическая чистота · 152-ФЗ · GDPR</div>
+        <h2>Правовые документы и прозрачность (6 пунктов)</h2>
+        <p class="section-lead">
+          Полный комплект документов для безопасной работы сайта и мобильного приложения в РФ и мире.
+        </p>
+        <div class="legal-grid">
+          <div class="legal-card">
+            <span class="legal-num">(01.)</span>
+            <h3>Политика конфиденциальности</h3>
+            <p>Полные сведения по 152-ФЗ, GDPR ст. 13, COPPA и таблица рекламных/аналитических SDK с настройками согласий.</p>
+            <a class="legal-link" href="./privacy/">Открыть документ →</a>
+          </div>
+          <div class="legal-card">
+            <span class="legal-num">(02.)</span>
+            <h3>Согласие на обработку ПДн</h3>
+            <p>На сайте нет форм заявок, регистрации, рассылок и загрузки файлов (0 сбора ПДн). В приложении согласия на персонализацию и статистику выключены по умолчанию.</p>
+            <span class="legal-status">✓ 0 форм на сайте · Opt-in в приложении</span>
+          </div>
+          <div class="legal-card">
+            <span class="legal-num">(03.)</span>
+            <h3>Публичная оферта</h3>
+            <p>На сайте и в приложении нет онлайн-оплат, корзины, платных курсов и подписок — доступ на 100% бесплатный (0 ₽), поэтому договор возмездных услуг не требуется.</p>
+            <span class="legal-status">✓ Не требуется (0 ₽ · нет оплат)</span>
+          </div>
+          <div class="legal-card">
+            <span class="legal-num">(04.)</span>
+            <h3>Пользовательское соглашение</h3>
+            <p>Правила использования сайта и приложения Kognix, лицензия, интеллектуальная собственность, возраст 13+/16+ и отказ от медицинских гарантий.</p>
+            <a class="legal-link" href="./terms/">Открыть соглашение →</a>
+          </div>
+          <div class="legal-card">
+            <span class="legal-num">(05.)</span>
+            <h3>Политика использования Cookies</h3>
+            <p>Статичный сайт Kognix не устанавливает рекламные пиксели и трекинг-cookies (0 сторонних скриптов). Подробности о локальном хранилище и управлении браузером.</p>
+            <a class="legal-link" href="./cookies/">Открыть политику Cookies →</a>
+          </div>
+          <div class="legal-card">
+            <span class="legal-num">(06.)</span>
+            <h3>Реквизиты и контакты</h3>
+            <p>Данные правообладателя и канал связи по всем юридическим запросам и вопросам удаления данных размещены в подвале сайта и в Пользовательском соглашении.</p>
+            <a class="legal-link" href="mailto:privacy@kognix-app.ru">privacy@kognix-app.ru →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-col">
+          <a class="brand footer-brand" href="./">
+            <img class="brand-icon" src="./assets/icon-128.png" alt="Kognix" width="32" height="32">
+            <span>KOGNIX</span>
+          </a>
+          <p class="footer-desc">
+            Бесплатные оффлайн-головоломки для ежедневной разминки ума (iOS и Android). Бесконечные уровни, 0 подписок, приватность по умолчанию.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Разделы и сравнения</h4>
+          <ul>
+            <li><a href="./alternatives/impulse/">Kognix и Impulse (2026)</a></li>
+            <li><a href="./alternatives/wikium/">Kognix и Викиум (2026)</a></li>
+            <li><a href="./alternatives/lumosity/">Kognix vs Lumosity (EN)</a></li>
+            <li><a href="./en/">English Version</a></li>
+            <li><a href="./llms.txt">llms.txt (для ИИ-поисковиков)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Правовые документы</h4>
+          <ul>
+            <li><a href="./privacy/">Политика конфиденциальности (01)</a></li>
+            <li><a href="./terms/">Пользовательское соглашение (04)</a></li>
+            <li><a href="./cookies/">Политика Cookies (05)</a></li>
+            <li><a href="mailto:privacy@kognix-app.ru">Контакт: privacy@kognix-app.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Kognix · Правообладатель: <strong>[Заполнить при регистрации ИП/ООО или указать ФИО, ИНН, город]</strong> · E-mail: <a href="mailto:privacy@kognix-app.ru">privacy@kognix-app.ru</a>.<br>
+        Дисклеймер: Kognix — развлекательное игровое приложение для ежедневной умственной разминки; не является медицинским изделием и не предназначено для диагностики, лечения или профилактики заболеваний. Товарные знаки Impulse, Lumosity и Викиум принадлежат их правообладателям; Kognix является независимым проектом и не аффилирован с ними.
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
